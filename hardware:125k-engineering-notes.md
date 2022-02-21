@@ -25,7 +25,7 @@ The RFID transponder embedded in the PSU ID cards appears to be a Microchip ATA5
 Note the `--` in the above output denotes a redacted byte for privacy, as this is the actual data on the card. The `ConfigBlock` contains the configuration of the card as it was programmed, and in this case the options can be deciphered from the following diagram in the [datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/ATA5577C-Read-Write-LF-RFID-IDIC-100-to-150-kHz-Data-Sheet-DS70005357B.pdf):
 
 
-![basic_options](../assets/125k_basic_options.png)
+![basic_options](assets/125k_basic_options.png)
 
 The config block in binary is:
 
