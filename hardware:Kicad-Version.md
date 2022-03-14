@@ -1,0 +1,1 @@
+The version of Kicad used for the schematic and boards is 6.99, nightly build dated 3-10-2022.
