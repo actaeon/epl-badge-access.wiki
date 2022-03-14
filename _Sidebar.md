@@ -1,7 +1,7 @@
 
 - [Home](https://github.com/actaeon/epl-badge-access/wiki)
 - Hardware
-  - [Kicad Version](https://github.com/actaeon/epl-badge-access/wiki/hardware:Kicad Version)
+  - [Kicad Version](https://github.com/actaeon/epl-badge-access/wiki/hardware:Kicad-Version)
   - [125k Engineering Notes](https://github.com/actaeon/epl-badge-access/wiki/hardware:125k-engineering-notes)
 - Software
   - Server
